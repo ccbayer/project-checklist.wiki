@@ -1,4 +1,4 @@
-[Home](./wiki)   
+[Home](./)   
 [Functional Requirements](#)   
 [Front-End](#)   
 [Back-End](#)   
