@@ -1,5 +1,3 @@
-# Front-End
-
 ### Options for UI:
 
 Still researching and comparing the following:

@@ -1,5 +1,3 @@
-# Back-End
-
 ## Architecture
 
 The back-end application will simply be a RESTful API that the front-end application can connect to.

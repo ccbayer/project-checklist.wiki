@@ -1,5 +1,3 @@
-# Functional requirements
-
 The application architecture should include the following:
 
 - Should be a single-page application

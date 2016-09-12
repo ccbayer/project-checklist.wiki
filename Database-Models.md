@@ -1,5 +1,3 @@
-# Database Models
-
 Work in progress.
 
 ### Project
