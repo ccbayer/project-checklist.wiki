@@ -1,5 +1,5 @@
 [Home](./)   
-[Functional Requirements](#)   
+[Functional Requirements](./Functional-Requirements)   
 [Front-End](#)   
 [Back-End](#)   
 [Hosting](#)   
