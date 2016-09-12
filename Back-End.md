@@ -22,9 +22,5 @@ This application will initially be hosted on the free tier of the Heroku platfor
 
 Other hosting options considered were:
 
-- [Amazon EC2](https://aws.amazon.com/ec2/)
-- [Nitrous](https://www.nitrous.io/pricing/)
-
-Amazon EC2 appeared to be more time-consuming to set up than Heroku.
-
-Nitrous didn't appear to be as flexible as Heroku.
+- [Amazon EC2](https://aws.amazon.com/ec2/) - Appeared to be more time-consuming to set up than Heroku.
+- [Nitrous](https://www.nitrous.io/pricing/) - Didn't appear to be as flexible as Heroku.
