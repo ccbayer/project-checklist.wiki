@@ -19,3 +19,5 @@
 - ChecklistID
 - Name (text)
 - Description (long text)
+
+![screen shot 2016-09-20 at 8 59 37 am](https://cloud.githubusercontent.com/assets/969755/18678360/9f342620-7f10-11e6-8d4b-e8b61ca86343.png)
