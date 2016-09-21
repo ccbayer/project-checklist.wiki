@@ -31,3 +31,9 @@
 - JS minified
 - Continuous integration configured
 - Code repository created
+- link checker https://validator.w3.org/checklink
+- Google Analytics
+- print css
+- 404 / error page if applicable
+- sitemap.xml if applicable
+- favicon
